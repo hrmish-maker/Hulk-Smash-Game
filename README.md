@@ -1,4 +1,5 @@
-<img width="474" height="842" alt="Hulk" src="https://github.com/user-attachments/assets/4f801509-4861-42f4-8799-ceef5d6a5645" />
+<img width="1920" height="1200" alt="Hulk 2" src="https://github.com/user-attachments/assets/e30854e9-751c-4520-8b84-47c6fc3aa46a" />
+
 
 
 
