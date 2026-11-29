@@ -13,3 +13,7 @@ by swapping the number in the front whenever there is a bigger number after it.
 Program full code below:
 
 [HulkSmash.java](https://github.com/user-attachments/files/35581211/HulkSmash.java)
+
+
+
+<img width="560" height="382" alt="Screenshot 2026-11-29 124648" src="https://github.com/user-attachments/assets/ded30df0-67c8-4ab1-abcf-2d904719b60e" />
